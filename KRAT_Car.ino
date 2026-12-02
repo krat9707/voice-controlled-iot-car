@@ -1,5 +1,3 @@
-#include "arduino_secrets.h"
-
 // L298N motor driver pin mapping (GPIO numbering, not NodeMCU D labels)
 #include <ESP8266WiFi.h>
 #include <ESP8266WebServer.h>
